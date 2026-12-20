@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a reproducible problem with a Kargana Forge addon.
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - Forever Totem Tracker
+        - Forever Totem Sequence
+        - Forever Combat Indicator
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      placeholder: "e.g. 0.18"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: WoW Forever client version and build
+      placeholder: "e.g. 1.60.1 / 71542"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Explain what you did before the problem occurred.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Error messages, screenshots, and other relevant addons
+      description: Remove personal information and credentials before posting.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and duplicate check
+      options:
+        - label: I checked existing issues and removed any sensitive information from my report.
+          required: true
