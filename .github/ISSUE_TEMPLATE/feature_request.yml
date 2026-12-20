@@ -7,9 +7,9 @@ body:
     attributes:
       label: Project
       options:
-        - Forever Totem Tracker
-        - Forever Totem Sequence
-        - Forever Combat Indicator
+        - Kargana Totem Tracker
+        - Kargana Totem Sequence
+        - Kargana Combat Indicator
         - New addon
         - General suggestion
     validations:
