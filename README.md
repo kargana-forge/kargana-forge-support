@@ -2,20 +2,39 @@
 
 **Forged for a better gameplay experience.**
 
-This is the public issue tracker for Kargana Forge addons for WoW Forever.
+Independent addon development for World of Warcraft.
 
-## Supported projects
+All addons are free to use, including future updates
+and improvements.
 
-- **Forever Totem Tracker** — totem timers and estimated party range.
-- **Forever Totem Sequence** — experimental one-key totem sequencing.
-- **Forever Combat Indicator** — standalone combat indicator.
+## Our Addons
 
-## Get help
+| Addon | Version | Status |
+|---|---|---|
+| Kargana Totem Tracker | v0.19 | Beta |
+| Kargana Combat Indicator | v1.1 | Beta |
+| Kargana Totem Sequence | v0.3.1 | Alpha |
 
-Use the repository's **Issues** tab to report a bug or suggest an improvement. Include the addon version, game client build, and steps to reproduce the issue.
+### Downloads
 
-Please search for similar issues before creating a new one. Do not share passwords, account details, private messages, or screenshots containing personal information.
+CurseForge download links will be available once
+the projects have been approved.
 
-This repository contains support documentation only, not the private addon source code or release ZIPs.
+## Support & Feedback
 
-Independent community project; not an official World of Warcraft or WoW Forever product.
+- [Report a bug](../../issues/new/choose)
+- [Request a feature](../../issues/new/choose)
+- [Browse existing issues](../../issues)
+
+When reporting a bug, please include the addon version,
+game client version and steps to reproduce the issue.
+
+Please avoid sharing personal or account information.
+
+## About Kargana Forge
+
+This repository is dedicated to community support,
+bug reports and feature requests.
+
+Kargana Forge is an independent community project
+and is not affiliated with Blizzard Entertainment.
