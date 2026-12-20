@@ -6,10 +6,10 @@ body:
     id: addon
     attributes:
       label: Addon
-      options:
-        - Forever Totem Tracker
-        - Forever Totem Sequence
-        - Forever Combat Indicator
+    options:
+        - Kargana Totem Tracker
+        - Kargana Totem Sequence
+        - Kargana Combat Indicator
         - Other / not sure
     validations:
       required: true
@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: Addon version
-      placeholder: "e.g. 0.18"
+       placeholder: "e.g. 0.19"
     validations:
       required: true
   - type: input
@@ -50,7 +50,7 @@ body:
     id: diagnostics
     attributes:
       label: Error messages, screenshots, and other relevant addons
-      description: Remove personal information and credentials before posting.
+     description: "For Totem Tracker, include /ftt debug. For Totem Sequence, include /ets debug. Remove personal information before posting."
   - type: checkboxes
     id: privacy
     attributes:
