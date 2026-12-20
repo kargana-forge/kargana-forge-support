@@ -6,7 +6,7 @@ body:
     id: addon
     attributes:
       label: Addon
-    options:
+      options:
         - Kargana Totem Tracker
         - Kargana Totem Sequence
         - Kargana Combat Indicator
@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: Addon version
-       placeholder: "e.g. 0.19"
+      placeholder: "e.g. 0.19"
     validations:
       required: true
   - type: input
@@ -49,8 +49,8 @@ body:
   - type: textarea
     id: diagnostics
     attributes:
-      label: Error messages, screenshots, and other relevant addons
-     description: "For Totem Tracker, include /ftt debug. For Totem Sequence, include /ets debug. Remove personal information before posting."
+      label: Error messages, screenshots, and diagnostics
+      description: "For Totem Tracker, include /ftt debug. For Totem Sequence, include /ets debug. Remove personal information before posting."
   - type: checkboxes
     id: privacy
     attributes:
