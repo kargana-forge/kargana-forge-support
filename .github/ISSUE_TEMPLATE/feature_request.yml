@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest an improvement or a new addon.
+title: "[Feature] "
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Project
+      options:
+        - Forever Totem Tracker
+        - Forever Totem Sequence
+        - Forever Combat Indicator
+        - New addon
+        - General suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or additional context
+      description: Remove personal information before posting.
