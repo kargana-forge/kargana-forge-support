@@ -15,11 +15,15 @@ and improvements.
 | Kargana Combat Indicator | v1.1 | Beta |
 | Kargana Totem Sequence | v0.3.1 | Alpha |
 
-### Downloads
+## Downloads
 
-CurseForge download links will be available once
-the projects have been approved.
+All Kargana Forge addons are free to download.
 
+| Addon | Download |
+|---|---|
+| Kargana Totem Tracker | [CurseForge](https://www.curseforge.com/wow/addons/kargana-totem-tracker) |
+| Kargana Combat Indicator | [CurseForge](https://www.curseforge.com/wow/addons/kargana-combat-indicator) |
+| Kargana Totem Sequence | [CurseForge](https://www.curseforge.com/wow/addons/kargana-totem-sequence) |
 ## Support & Feedback
 
 - [Report a bug](../../issues/new/choose)
