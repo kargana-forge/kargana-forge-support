@@ -42,3 +42,15 @@ bug reports and feature requests.
 
 Kargana Forge is an independent community project
 and is not affiliated with Blizzard Entertainment.
+
+## Support Kargana Forge
+
+All addons and future updates are free.
+
+If you enjoy my work and would like to support
+continued development, consider joining the
+Kargana Forge community on Patreon.
+
+[Visit Kargana Forge on Patreon](https://www.patreon.com/cw/kargana)
+
+**Forged for a better gameplay experience.**
